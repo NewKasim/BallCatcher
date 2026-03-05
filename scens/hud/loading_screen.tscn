@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://crsfjs3j6be0e"]
+
+[ext_resource type="Script" uid="uid://chlhdnjptt7r2" path="res://scripts/main/loading_screen.gd" id="1_81ilq"]
+[ext_resource type="Texture2D" uid="uid://cdiwonhd6hidb" path="res://assetes/background/blue_land portairt.png" id="1_bqjrq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bqjrq"]
+font_size = 100
+font_color = Color(0.58595705, 0.37433386, 0.23165756, 1)
+
+[node name="LoadingScreen" type="Control" unique_id=333668602]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_81ilq")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1480988129]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_bqjrq")
+
+[node name="Label" type="Label" parent="." unique_id=582435877]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 418.0
+offset_right = 681.0
+offset_bottom = 555.0
+text = "BallKeeper"
+label_settings = SubResource("LabelSettings_bqjrq")
+horizontal_alignment = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1421350923]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 712.0
+offset_right = 689.0
+offset_bottom = 802.0
+
+[node name="loadingAlert" type="AcceptDialog" parent="." unique_id=587719093]
+oversampling_override = 1.0
+initial_position = 3
+current_screen = 0
+
+[node name="FaildAlert" type="AcceptDialog" parent="." unique_id=1242028936]
+oversampling_override = 1.0
+initial_position = 3
+current_screen = 0

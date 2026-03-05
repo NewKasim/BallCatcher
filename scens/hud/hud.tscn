@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://degxy2c7opyls"]
+
+[ext_resource type="Texture2D" uid="uid://drtsp0nxbnp8e" path="res://assetes/hud/leftbutton.png" id="1_7dcu2"]
+[ext_resource type="Script" uid="uid://dch6hi7wnmjnf" path="res://scripts/ui/hud.gd" id="1_oonxu"]
+[ext_resource type="Texture2D" uid="uid://ts5uughhj2mk" path="res://assetes/hud/leftbuttontrans.png" id="2_oonxu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xnsbc"]
+radius = 39.82
+
+[node name="hud" type="Control" unique_id=1431382172]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_oonxu")
+
+[node name="buttonContainer" type="Control" parent="." unique_id=105855772]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -193.0
+offset_right = 20.0
+offset_bottom = -153.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="leftcon" type="Control" parent="buttonContainer" unique_id=586575743]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -111.0
+offset_top = -20.0
+offset_right = -71.0
+offset_bottom = 20.0
+grow_vertical = 2
+
+[node name="left" type="TouchScreenButton" parent="buttonContainer/leftcon" unique_id=1406237220]
+texture_normal = ExtResource("1_7dcu2")
+texture_pressed = ExtResource("2_oonxu")
+shape = SubResource("CircleShape2D_xnsbc")
+
+[connection signal="pressed" from="buttonContainer/leftcon/left" to="." method="_on_left_pressed"]
+[connection signal="released" from="buttonContainer/leftcon/left" to="." method="_on_left_released"]

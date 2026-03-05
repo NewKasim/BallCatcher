@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://bcuygtgg4tger"]
+
+[ext_resource type="Texture2D" uid="uid://bi0i13m8ou2b5" path="res://assetes/hero/metal.png" id="1_yymye"]
+
+[sub_resource type="GDScript" id="GDScript_yymye"]
+script/source = "extends CharacterBody2D
+
+var moveleft:bool = false
+
+var speed:float = 100.0
+
+func _physics_process(_delta: float) -> void:
+	
+	if moveleft:
+		velocity.x = -1 * speed
+	else:
+		velocity.x = move_toward(velocity.x,0,speed)
+	
+	move_and_slide()
+
+
+func _on_left_start_move():
+	moveleft=true
+
+func _on_left_end_move():
+	moveleft=false
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yymye"]
+size = Vector2(204, 48)
+
+[node name="Hero" type="CharacterBody2D" unique_id=1743469858]
+script = SubResource("GDScript_yymye")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=693775993]
+position = Vector2(-1, 2)
+shape = SubResource("RectangleShape2D_yymye")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=777211928]
+rotation = 1.5727495
+texture = ExtResource("1_yymye")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2083412801]
+limit_left = 0
+limit_top = -2000
+limit_right = 700
+limit_bottom = 1000

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bmypwl7mhq4q2"]
+
+[ext_resource type="Script" uid="uid://d3w6nc1c8jgec" path="res://scripts/main/game.gd" id="1_cx2k3"]
+[ext_resource type="PackedScene" uid="uid://bcuygtgg4tger" path="res://scens/hero/hero.tscn" id="2_iy85a"]
+[ext_resource type="PackedScene" uid="uid://degxy2c7opyls" path="res://scens/hud/hud.tscn" id="3_btetf"]
+
+[node name="Game" type="Node" unique_id=1438466459]
+script = ExtResource("1_cx2k3")
+
+[node name="levelcontainer" type="Node2D" parent="." unique_id=2040118785]
+position = Vector2(0, -12)
+
+[node name="Hero" parent="." unique_id=1743469858 instance=ExtResource("2_iy85a")]
+position = Vector2(386.00003, 621)
+rotation = 0.017395873
+
+[node name="ui" type="CanvasLayer" parent="." unique_id=44784815]
+
+[node name="hud" parent="ui" unique_id=1431382172 instance=ExtResource("3_btetf")]
+offset_left = 10.0
+offset_top = 15.0
+offset_right = 10.0
+offset_bottom = 15.0
