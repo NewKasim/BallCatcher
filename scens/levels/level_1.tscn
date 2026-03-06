@@ -1,17 +1,27 @@
 [gd_scene format=3 uid="uid://yv8hcyqnejp5"]
 
 [ext_resource type="Texture2D" uid="uid://cdiwonhd6hidb" path="res://assetes/background/blue_land portairt.png" id="1_jd3jv"]
+[ext_resource type="PackedScene" uid="uid://2j67iotknsel" path="res://scens/common/screenbondry.tscn" id="2_xfriy"]
 
 [node name="level_1" type="Node2D" unique_id=201509613]
 
 [node name="BlueLandPortairt" type="Sprite2D" parent="." unique_id=2125851253]
-position = Vector2(330.8789, 616.5451)
+position = Vector2(330.87842, 616.5451)
 rotation = -0.002411616
-scale = Vector2(1.3528737, 1.1579518)
+scale = Vector2(2.1334963, 1.1579518)
 texture = ExtResource("1_jd3jv")
 
 [node name="BlueLandPortairt2" type="Sprite2D" parent="." unique_id=321942849]
-position = Vector2(328.979, -825.8432)
+position = Vector2(343.0302, -825.8771)
 rotation = -0.002411616
-scale = Vector2(1.35291, 1.1579518)
+scale = Vector2(2.0945003, 1.1579518)
 texture = ExtResource("1_jd3jv")
+
+[node name="BlueLandPortairt3" type="Sprite2D" parent="." unique_id=884629455]
+position = Vector2(329.10187, -2287.0679)
+rotation = -0.002411616
+scale = Vector2(2.1335323, 1.1579518)
+texture = ExtResource("1_jd3jv")
+
+[node name="screenbondry" parent="." unique_id=578217234 instance=ExtResource("2_xfriy")]
+position = Vector2(28, 56)

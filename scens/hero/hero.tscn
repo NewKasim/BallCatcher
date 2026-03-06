@@ -6,16 +6,14 @@
 script/source = "extends CharacterBody2D
 
 var moveleft:bool = false
-
-var speed:float = 100.0
+var moveright:bool = false
+var speed:float = 200.0
+const up_speed:float =100.0
 
 func _physics_process(_delta: float) -> void:
-	
-	if moveleft:
-		velocity.x = -1 * speed
-	else:
-		velocity.x = move_toward(velocity.x,0,speed)
-	
+	var dir = int(moveright)-int(moveleft)
+	velocity.x =dir*speed
+	velocity.y =-up_speed 
 	move_and_slide()
 
 
@@ -24,6 +22,12 @@ func _on_left_start_move():
 
 func _on_left_end_move():
 	moveleft=false
+
+func _on_right_start_move():
+	moveright=true
+
+func _on_right_end_move():
+	moveright=false
 "
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yymye"]

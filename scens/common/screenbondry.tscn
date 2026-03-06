@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://2j67iotknsel"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ph8j0"]
+size = Vector2(318, 4398)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_20rb0"]
+size = Vector2(1907, 171)
+
+[node name="screenbondry" type="StaticBody2D" unique_id=669657135]
+
+[node name="leftsidewall" type="CollisionShape2D" parent="." unique_id=462975252]
+position = Vector2(-270, -971)
+shape = SubResource("RectangleShape2D_ph8j0")
+
+[node name="rightsidewall" type="CollisionShape2D" parent="." unique_id=568353775]
+position = Vector2(902, -939)
+shape = SubResource("RectangleShape2D_ph8j0")
+
+[node name="downwall" type="CollisionShape2D" parent="." unique_id=1417701727]
+position = Vector2(312, 1170)
+shape = SubResource("RectangleShape2D_20rb0")
+
+[node name="upwall" type="CollisionShape2D" parent="." unique_id=663712866]
+position = Vector2(299, -3226)
+shape = SubResource("RectangleShape2D_20rb0")

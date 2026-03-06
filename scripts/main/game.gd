@@ -10,6 +10,8 @@ func _ready() -> void:
 	loadlevel(GameManger.allLevelpath[1])
 	hud.leftbuttonpressed.connect(player._on_left_start_move)
 	hud.leftbuttonrelesed.connect(player._on_left_end_move)
+	hud.rightbuttonpressed.connect(player._on_right_start_move)
+	hud.rightbuttonrelesed.connect(player._on_right_end_move)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
