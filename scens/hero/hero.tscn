@@ -34,6 +34,7 @@ func _on_right_end_move():
 size = Vector2(204, 48)
 
 [node name="Hero" type="CharacterBody2D" unique_id=1743469858]
+collision_mask = 8
 script = SubResource("GDScript_yymye")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=693775993]

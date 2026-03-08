@@ -14,6 +14,9 @@ position = Vector2(0, -12)
 position = Vector2(386.00003, 621)
 rotation = 0.017395873
 
+[node name="ballswaning" type="Marker2D" parent="Hero" unique_id=1931095905]
+position = Vector2(0.12934154, -165.02724)
+
 [node name="ui" type="CanvasLayer" parent="." unique_id=44784815]
 
 [node name="hud" parent="ui" unique_id=1431382172 instance=ExtResource("3_btetf")]

@@ -10,6 +10,8 @@ signal rightbuttonrelesed
 
 
 
+func _ready() -> void:
+	$HBoxContainer/lifeinddis.text = str(GameManger.life)
 
 
 func _on_left_pressed() -> void:

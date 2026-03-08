@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://buiqekv0ffr7j"]
+
+[ext_resource type="Texture2D" uid="uid://cmunlqi37e5j1" path="res://assetes/hero/ball.png" id="1_0elvx"]
+[ext_resource type="Script" uid="uid://02a40di3g34j" path="res://scripts/hero/ball.gd" id="1_xopxx"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_0elvx"]
+friction = 0.0
+bounce = 4.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0elvx"]
+radius = 29.068884
+
+[node name="ball" type="RigidBody2D" unique_id=1190720908]
+collision_layer = 2
+physics_material_override = SubResource("PhysicsMaterial_0elvx")
+script = ExtResource("1_xopxx")
+
+[node name="ballsprite" type="Sprite2D" parent="." unique_id=191243950]
+texture = ExtResource("1_0elvx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=420846110]
+shape = SubResource("CircleShape2D_0elvx")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=530959728]
+target_position = Vector2(-2, 209)

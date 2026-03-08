@@ -2,9 +2,21 @@
 
 [ext_resource type="Texture2D" uid="uid://drtsp0nxbnp8e" path="res://assetes/hud/leftbutton.png" id="1_7dcu2"]
 [ext_resource type="Script" uid="uid://dch6hi7wnmjnf" path="res://scripts/ui/hud.gd" id="1_oonxu"]
+[ext_resource type="Texture2D" uid="uid://b3bekm1q8rmbj" path="res://assetes/hud/heart.png" id="2_5cq1o"]
 [ext_resource type="Texture2D" uid="uid://ts5uughhj2mk" path="res://assetes/hud/leftbuttontrans.png" id="2_oonxu"]
+[ext_resource type="Texture2D" uid="uid://cvooi8mc7k06" path="res://assetes/hud/flatDark13.png" id="3_0rwdw"]
 [ext_resource type="Texture2D" uid="uid://crl3wugcaemy8" path="res://assetes/hud/rightbutton.png" id="4_imfyg"]
+[ext_resource type="Texture2D" uid="uid://d3jpfmqtk0fxh" path="res://assetes/hud/puasetran.png" id="4_jrgeg"]
 [ext_resource type="Texture2D" uid="uid://c2f5qpkf7f73t" path="res://assetes/hud/rightbuttontranpre.png" id="5_1ysew"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_du831"]
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_20fq5"]
+font_size = 30
+
+[sub_resource type="LabelSettings" id="LabelSettings_ntblh"]
+font_size = 30
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_xnsbc"]
 radius = 39.82
@@ -20,6 +32,58 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_oonxu")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1512824644]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -358.0
+offset_top = 88.0
+offset_right = 213.0
+offset_bottom = 193.0
+grow_horizontal = 2
+theme_override_constants/separation = 200
+
+[node name="scoredis" type="Label" parent="HBoxContainer" unique_id=686380990]
+layout_mode = 2
+text = "Score:10"
+label_settings = SubResource("LabelSettings_du831")
+
+[node name="lifeindicator" type="Sprite2D" parent="HBoxContainer" unique_id=287861521]
+position = Vector2(284.5, 51)
+scale = Vector2(0.6033333, 0.5433334)
+texture = ExtResource("2_5cq1o")
+
+[node name="lifeinddis" type="Label" parent="HBoxContainer" unique_id=1990894391]
+layout_mode = 2
+text = "0"
+label_settings = SubResource("LabelSettings_20fq5")
+
+[node name="timercounter" type="Sprite2D" parent="HBoxContainer" unique_id=1045282027]
+position = Vector2(502.49997, 55)
+scale = Vector2(0.70666677, 0.6033334)
+texture = ExtResource("2_5cq1o")
+
+[node name="timercounterdis" type="Label" parent="HBoxContainer" unique_id=1870452946]
+layout_mode = 2
+text = "30"
+label_settings = SubResource("LabelSettings_ntblh")
+
+[node name="pausebuttonholder" type="Control" parent="." unique_id=1885468764]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+
+[node name="pausebutton" type="TouchScreenButton" parent="pausebuttonholder" unique_id=1565902743]
+position = Vector2(317, 104)
+texture_normal = ExtResource("3_0rwdw")
+texture_pressed = ExtResource("4_jrgeg")
 
 [node name="buttonContainer" type="Control" parent="." unique_id=105855772]
 layout_mode = 1

@@ -17,7 +17,7 @@ position = Vector2(902, -939)
 shape = SubResource("RectangleShape2D_ph8j0")
 
 [node name="downwall" type="CollisionShape2D" parent="." unique_id=1417701727]
-position = Vector2(312, 1170)
+position = Vector2(312, 2147)
 shape = SubResource("RectangleShape2D_20rb0")
 
 [node name="upwall" type="CollisionShape2D" parent="." unique_id=663712866]
